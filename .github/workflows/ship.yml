@@ -79,8 +79,8 @@ jobs:
       - name: Lint
         run: bunx --bun oxlint . --quiet
 
-      - name: Check
-        run: bun run check
+      - name: Typecheck
+        run: bun run typecheck
 
       - name: Install FReview shell dependency
         run: |
