@@ -1,0 +1,11 @@
+{
+  "printWidth": 80,
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "convex/_generated/**",
+    "bun.lock",
+    "bun.lockb",
+    ".next/**",
+    ".vercel/**"
+  ]
+}

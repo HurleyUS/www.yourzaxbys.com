@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { PiCaretUpLight } from "react-icons/pi";
+import { ChevronUp } from "lucide-react";
 
 export function AccessibilityWrapper({
   children,
@@ -19,7 +19,7 @@ export function AccessibilityWrapper({
       >
         <a href="#top" title="Back to top">
           <span className="sr-only focus:not-sr-only">Back to top</span>
-          <PiCaretUpLight />
+          <ChevronUp className="h-4 w-4" />
         </a>
       </Button>
     </>
