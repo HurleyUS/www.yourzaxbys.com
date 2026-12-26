@@ -70,17 +70,17 @@ jobs:
             bun install --no-save
           fi
 
-      - name: Format
-        run: bunx --bun prettier@3.6.2 --write . --ignore-path .gitignore --ignore-unknown
-
-      - name: Verify formatter produced no diff
-        run: git diff --exit-code
+      - name: Format check
+        run: bun run format:check
 
       - name: Lint
-        run: bunx --bun oxlint . --quiet
+        run: bun run lint
 
       - name: Typecheck
         run: bun run typecheck
+
+      - name: Test
+        run: bun run test
 
       - name: Install FReview shell dependency
         run: |
@@ -100,7 +100,6 @@ jobs:
         env:
           NEXT_SKIP_BUILD_TYPECHECK: "1"
         run: |
-          export GZ_OPT="-9"
           bunx convex deploy --yes --cmd 'bunx --bun vercel build --prod --token="$VERCEL_TOKEN"'
 
       - name: Build Vercel output
@@ -108,13 +107,10 @@ jobs:
         env:
           NEXT_SKIP_BUILD_TYPECHECK: "1"
         run: |
-          export GZ_OPT="-9"
           bunx --bun vercel build --prod --token="$VERCEL_TOKEN"
 
       - name: Archive Vercel output
-        run: |
-          export GZ_OPT="-9"
-          tar -czf vercel-output.tgz .vercel/output
+        run: tar -czf vercel-output.tgz .vercel/output
 
       - name: Upload Vercel output artifact
         uses: actions/upload-artifact@v4
