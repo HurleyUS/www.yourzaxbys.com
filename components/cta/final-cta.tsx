@@ -19,7 +19,10 @@ export function FinalCTA() {
         <Headphones className="h-5 w-5 mr-2" />
         <span>
           Need help?{" "}
-          <a href="mailto:support@yourzaxbys.com" className="underline hover:text-white">
+          <a
+            href="mailto:support@yourzaxbys.com"
+            className="underline hover:text-white"
+          >
             Email support@yourzaxbys.com
           </a>
         </span>

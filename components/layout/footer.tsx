@@ -100,7 +100,10 @@ export function Footer() {
               </div>
               <div className="flex items-center">
                 <Mail className="h-4 w-4 mr-2" />
-                <a href="mailto:support@yourzaxbys.com" className="hover:text-white">
+                <a
+                  href="mailto:support@yourzaxbys.com"
+                  className="hover:text-white"
+                >
                   support@yourzaxbys.com
                 </a>
               </div>

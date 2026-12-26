@@ -255,11 +255,16 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-gray-900">Email</h3>
                     <p className="text-gray-600">
-                      <a href="mailto:support@yourzaxbys.com" className="text-red-600 hover:underline">
+                      <a
+                        href="mailto:support@yourzaxbys.com"
+                        className="text-red-600 hover:underline"
+                      >
                         support@yourzaxbys.com
                       </a>
                     </p>
-                    <p className="text-sm text-gray-500">Preferred contact — no public phone line published</p>
+                    <p className="text-sm text-gray-500">
+                      Preferred contact — no public phone line published
+                    </p>
                   </div>
                 </div>
 
